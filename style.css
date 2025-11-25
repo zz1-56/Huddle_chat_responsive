@@ -1,0 +1,271 @@
+body{
+    background-color: hsl(257, 40%, 49%);
+    background-image: url('images/bg-mobile.svg');
+    
+    background-repeat:no-repeat;
+    font-family: 'Open Sans', sans-serif;
+
+    
+}
+
+.parent {
+    display: flex;
+    flex-direction: column;
+    gap: 10%;
+}
+.mobile{
+    display: block;
+}
+
+
+
+/* images section */
+.parent .images{
+    display: flex;
+    flex-direction: column;
+    gap: 70px;
+
+}
+.parent .images .devices_image{
+    width: 85%;
+}
+.parent .images .logo {
+
+    width: 40%;
+
+}
+.parent .images img {
+    margin-left: 7%;
+}
+
+
+
+
+
+/* title section */
+
+
+.parent .title {
+    text-align: center;
+}
+.parent .title h1 {
+    font-size: 26px;
+    color: white;
+    font-weight:500;
+    font-family: 'Poppins';
+}
+.parent .title p {
+    font-size: large;
+    color: #fffefeb5;
+    line-height: 1.6;
+    padding-bottom: 15px;
+    
+}
+.parent .title button {
+
+    
+    width: 60%;
+    padding: 4.5% 7%;
+    color: hsl(257, 40%, 49%);
+    border: none;
+    border-radius: 50px;
+    box-shadow: black 0px 2px 6px 0px;
+    cursor: pointer;
+}
+.parent .title button:hover{
+    transition: 1s;
+    color: white;
+    background-color: hsl(300, 69%, 71%); 
+    box-shadow: white 0px 2px 20px 2px;
+
+}
+
+
+
+
+/* footer section */
+footer{
+    margin-top: 15%;
+}
+footer .social-media{
+    list-style: none;
+    text-align: center;
+    padding: 0;
+    
+    
+}
+footer .social-media li  a svg{
+    width: 25px;
+    height: 25px;
+    border-radius: 20px;
+    text-align: center;
+    border: 1px solid white;
+    padding: 5px;
+    border-radius: 90px;
+    color: white;
+
+    
+
+}
+footer .social-media li svg:hover{
+    transition: 1s;
+    
+    color: #F855C3; 
+    
+    border-color: #F855C3;
+    box-shadow: white 0px 0px 11px 0px;
+    
+}
+
+
+footer .social-media li {
+    text-align: center;
+    display: inline-block;
+    margin: 5px;
+}
+
+
+
+
+
+
+@media (min-width:1024px) and (max-height:800px){
+    body{
+        background-image: url('images/bg-desktop.svg');
+
+        padding: 3% 0;
+        padding-bottom: 0%;
+
+
+    }
+
+    .mobile{
+        display: none;
+    }
+    .desktop{
+        display: block;
+    }
+
+
+    /* images section */
+    .parent {
+        display: flex;
+        flex-direction: row;
+        gap: 0;
+        align-content: center;
+        align-items: center;
+        /* min-height: 85vh; */
+        min-height: 82vh;
+
+    }
+    .parent .images {
+        flex-direction: column;
+        gap: 54px;
+        width: 60%;
+    }
+    .parent .images .devices_image{
+        width: 80%;
+    }
+    .parent .images .logo{
+        width: 22%;
+    }
+
+
+    /* title section */
+    .parent .title {
+        text-align: left;
+        display: flex;
+        flex-direction: column;
+        width: 50%;
+    }
+    .parent .title h1 {
+        font-size: 50px;
+        font-size: xx-large;
+        color: white;
+        font-weight: 600;
+        
+    }
+    .parent .title p {
+        margin-top: 0;
+        font-size: medium;
+        padding-bottom: 0;
+        
+    }
+    .parent .title button{
+        width: 43%;
+        padding: 3.5% 7%;
+        font-size: medium;
+        
+
+    }
+
+
+    /* footer section */
+    footer {
+        justify-content: flex-end;
+        
+        margin-top: 0;
+        margin-bottom: 0;
+        position: absolute;
+        width: 99%;
+        bottom: 2%;
+    }
+    footer .social-media{
+        text-align: right;
+        margin-right: 5%;
+        margin-bottom: 0;
+    }
+
+    .social-media a {
+        width: 50px;
+        height: 50px;
+    }
+
+
+}
+
+@media (min-width:768px) and (max-width:1024px) and (min-height:900px){
+    body{
+        background-image: url('images/bg-desktop.svg');
+        background-size: cover;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 0;
+    }
+    .mobile{
+        display: none;
+    }
+    .parent .desktop {
+        display: block;
+    }
+    .parent{
+        width: 100%;
+    }
+    .parent .images .logo{
+        width: 32%;
+    }
+    .parent .title h1{
+        font-size: 4vh;
+    }
+    .parent .title p {
+        font-size: 2vh;
+    }
+    footer{
+        margin-top: 5%;
+    }
+    footer .social-media {
+        display: flex;
+        gap: 8%;
+        align-items: center;
+        justify-content: center;
+    }
+    footer .social-media li a svg{
+        width: 5vh;
+        height: 5vh;
+        
+    }
+
+
+}
